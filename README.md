@@ -8,7 +8,7 @@
 
 <a href="https://axiom.trade/@talt"><img src="https://img.shields.io/badge/axiom.trade-%40talt-334155?style=flat-square&labelColor=0d1117" /></a>
 <a href="https://github.com/thomasetienne"><img src="https://img.shields.io/badge/status-shipping-334155?style=flat-square&labelColor=0d1117" /></a>
-<a href="mailto:taltcryptopro@gmail.com"><img src="https://img.shields.io/badge/contact-email-334155?style=flat-square&labelColor=0d1117" /></a>
+<a href="mailto:thomas.invision@gmail.com"><img src="https://img.shields.io/badge/contact-email-334155?style=flat-square&labelColor=0d1117" /></a>
 
 </div>
 
