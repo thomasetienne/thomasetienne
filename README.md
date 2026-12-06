@@ -14,6 +14,10 @@
 
 ---
 
+**[Biblio](https://github.com/thomasetienne/biblio)** · Python CLI for ebook search and checksum-verified downloads. [Try it with a public-domain title](https://github.com/thomasetienne/biblio#try-it).
+
+---
+
 ### 🧭 &nbsp; What I work on
 
 <table>
@@ -65,8 +69,6 @@ Verified data oracles, on-chain attestation, x402-payable agent tools.
 <a href="https://github.com/thomasetienne/MoltOracle"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thomasetienne&repo=MoltOracle&theme=github_dark_dimmed&hide_border=true&bg_color=0d1117&title_color=e2e8f0&icon_color=94a3b8&text_color=94a3b8" height="120" /></a>
 
 </div>
-
-**Developer tooling** · [Biblio](https://github.com/thomasetienne/biblio), a Python CLI for finding and saving verified ebooks.
 
 ---
 
