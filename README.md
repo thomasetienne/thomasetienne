@@ -66,6 +66,8 @@ Verified data oracles, on-chain attestation, x402-payable agent tools.
 
 </div>
 
+**Developer tooling** · [Biblio](https://github.com/thomasetienne/biblio), a Python CLI for finding and saving verified ebooks.
+
 ---
 
 ### 🚀 &nbsp; Now
