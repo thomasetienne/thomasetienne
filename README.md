@@ -16,6 +16,8 @@
 
 **[Biblio](https://github.com/thomasetienne/biblio)** · Python CLI for ebook search and checksum-verified downloads. [Try it with a public-domain title](https://github.com/thomasetienne/biblio#try-it).
 
+I contributed Folio’s fix for download filename collisions. [Released in Folio v0.4.2](https://github.com/jonaprieto/folio/releases/tag/v0.4.2).
+
 ---
 
 ### 🧭 &nbsp; What I work on
